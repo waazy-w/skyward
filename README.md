@@ -2,7 +2,7 @@
 
 **See every satellite above you, live, and what happens if they crash.**
 
-### ▶️ [Try it: waazy-w.github.io/skyward](https://waazy-w.github.io/skyward/)
+### ▶️ [Try it: imwaazy.github.io/skyward](https://imwaazy.github.io/skyward/)
 
 ![Skyward demo](docs/demo.gif)
 
